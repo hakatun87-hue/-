@@ -1,0 +1,58 @@
+@media (max-width: 1170px) {
+    .card{
+        max-width: 235px;
+    }
+    .card img{
+        height: 140px;
+    }
+}
+
+
+@media (max-width: 1054px) {
+    .countries{
+        justify-content: space-evenly;
+    }
+}
+
+@media (max-width: 700px) {
+    .title{
+        font-size: 22px;
+    }
+
+    .darkMode{
+        font-size: 15px;
+    }
+    .form{
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 534px) {
+    .card{
+        max-width: 264px;
+    }
+    .card img{
+        height: 160px;
+    }
+}
+
+
+@media (max-width:400px) {
+    .title{
+        font-size: 20px;
+    }
+
+    .darkMode{
+        font-size: 14px;
+    }
+
+    .fa-moon{
+        display: block;
+        font-size: 22px;
+        /* transform: rotateY(180deg); */
+    }
+    .darkMode span{
+        display: none;
+    }
+    
+}

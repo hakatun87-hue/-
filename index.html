@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyTeam</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#014d56] text-white font-sans">
+  <!-- Header -->
+  <header class="max-w-6xl mx-auto py-6 px-4">
+  <div class="flex items-center justify-between">
+    <h1 class="text-2xl font-bold text-white">myteam</h1>
+
+    <!-- Обёртка для чекбокса и меню -->
+    <div class="md:hidden flex flex-col items-end">
+      <input type="checkbox" id="menu-toggle" class="hidden peer" />
+      <label for="menu-toggle" class="cursor-pointer font-semibold border border-white rounded px-4 py-2 text-white hover:bg-white hover:text-[#014d56] transition select-none">
+        Menu
+      </label>
+
+      <!-- 📦 Мобильное меню в жёлтом боксе -->
+      <nav class="peer-checked:flex hidden flex-col mt-2 space-y-2 bg-yellow-400 text-[#014d56] rounded p-4 w-60 shadow-lg">
+        <a href="#" class="hover:underline font-semibold">home</a>
+        <a href="#" class="hover:underline font-semibold">about</a>
+        <a href="#" class="hover:underline font-semibold">services</a>
+        <a href="#" class="border border-[#014d56] rounded-full px-4 py-2 hover:bg-[#014d56] hover:text-white transition text-sm w-fit font-semibold">contact us</a>
+      </nav>
+    </div>
+
+    <!-- Десктоп меню -->
+    <nav class="hidden md:flex space-x-6 items-center text-white">
+      <a href="#" class="hover:underline">home</a>
+      <a href="#" class="hover:underline">about</a>
+      <a href="#" class="hover:underline">services</a>
+      <a href="#" class="border border-white rounded-full px-4 py-2 hover:bg-white hover:text-[#014d56] transition text-sm">contact us</a>
+    </nav>
+  </div>
+</header>
+
+
+  <!-- About Section -->
+  <section class="max-w-6xl mx-auto py-16 px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center text-center md:text-left">
+    <h2 class="text-4xl sm:text-5xl font-bold">About</h2>
+    <p class="text-base sm:text-lg leading-relaxed">
+      We help companies build dynamic teams made up of top global talent. Using our
+      network of passionate professionals we drive innovation and deliver incredible
+      outcomes. Talented, diverse teams shape the best products and experiences. We’ll
+      bring those teams to you.
+    </p>
+  </section>
+
+  <!-- Directors Section -->
+  <section class="bg-[#012f34] py-16 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12">Meet the directors</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <!-- Director Card -->
+        <div class="bg-[#014d56] rounded-lg p-6 flex flex-col items-center text-center">
+          <img src="/f793cb0468e986e2c3676c948d91be057b3e02a7.png" alt="Nikita Marks" class="w-24 h-24 rounded-full mb-4">
+          <h3 class="text-lg font-bold">Nikita Marks</h3>
+          <p class="italic text-sm mb-4">Founder & CEO</p>
+          <button class="w-10 h-10 flex items-center justify-center bg-[#f67e7e] text-black rounded-full text-2xl font-bold">
+            +
+          </button>
+        </div>
+
+        <div class="bg-[#014d56] rounded-lg p-6 flex flex-col items-center text-center">
+          <img src="/Oval.png" alt="Cristian Duncan" class="w-24 h-24 rounded-full mb-4">
+          <h3 class="text-lg font-bold">Cristian Duncan</h3>
+          <p class="italic text-sm mb-4">Co-founder & COO</p>
+          <button class="w-10 h-10 flex items-center justify-center bg-[#f67e7e] text-black rounded-full text-2xl font-bold">
+            +
+          </button>
+        </div>
+
+        <div class="bg-[#014d56] rounded-lg p-6 flex flex-col items-center text-center">
+          <img src="/Oval1.png" alt="Cruz Hamer" class="w-24 h-24 rounded-full mb-4">
+          <h3 class="text-lg font-bold">Cruz Hamer</h3>
+          <p class="italic text-sm mb-4">Co-founder & CTO</p>
+          <button class="w-10 h-10 flex items-center justify-center bg-[#f67e7e] text-black rounded-full text-2xl font-bold">
+            +
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients Section -->
+  <section class="py-16 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12">Some of our clients</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 items-center justify-items-center">
+        <img src="/gadgets.png" alt="The Verge" class="h-8 md:h-10">
+        <img src="/teach.png" alt="The Jakarta Post" class="h-8 md:h-10">
+        <img src="/guard.png" alt="The Guardian" class="h-8 md:h-10">
+        <img src="/post.png" alt="Tech Radar" class="h-8 md:h-10">
+        <img src="/ver.png" alt="Gadgets Now" class="h-8 md:h-10">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-[#f67e7e] text-[#014d56] py-16 px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to get started?</h2>
+    <a href="#" class="border border-[#014d56] rounded-full px-6 py-3 font-semibold hover:bg-[#014d56] hover:text-white transition">
+      contact us
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#002529] text-white py-8 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
+      <h3 class="text-xl font-bold">myteam</h3>
+      <div class="flex space-x-4">
+        <a href="#"><img src="/insta.png" class="w-6 h-6" alt="Instagram"></a>
+        <a href="#"><img src="/face.png" class="w-6 h-6" alt="Facebook"></a>
+        <a href="#"><img src="/twitter.png" class="w-6 h-6" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
